@@ -60,7 +60,7 @@
         "symfony/debug": "3.4.2",
         "symfony/yaml": "3.4.2",
         "symfony/stopwatch" : "3.4.2",
-        "phpunit/phpunit" : "5.7.24",
+        "phpunit/phpunit" : "^10.5",
         "phpunit/phpunit-selenium": "3.0.3"
     }
 }
