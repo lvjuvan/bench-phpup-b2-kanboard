@@ -1,0 +1,9 @@
+<?xml version="1.0"?>
+<psalm xmlns="https://getpsalm.org/schema/config" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="https://getpsalm.org/schema/config https://getpsalm.org/schema/config.xsd">
+    <projectFiles>
+        <directory name="app"/>
+    </projectFiles>
+    <issueHandlers>
+        <UnusedVariable errorLevel="info"/>
+    </issueHandlers>
+</psalm>
